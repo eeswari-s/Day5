@@ -1,0 +1,19 @@
+React Hook
+
+1.usestate:
+              -usestate is a React Hook used to tore and update data inside a component.
+              -When the state changes, Recat automatically re-render the UI.
+useses:
+          -Normal javascrip variable cannot update UI.
+
+Syntax: 
+           const[setValue ,setStateValue]=usestate(initialvalue)
+
+Types:
+1.Number State
+2.String State
+3.Boolean State
+4.object State
+5.ArrayState
+
+ 
