@@ -1,0 +1,60 @@
+.comments-container {
+  padding: 30px;
+  background-color: #f2f4f8;
+  min-height: 100vh;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 32px;
+  color: #222;
+}
+
+.comments-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.comment-card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.comment-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.15);
+}
+
+.comment-name {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 6px;
+}
+
+.comment-email {
+  font-size: 14px;
+  color: #0066cc;
+  margin-bottom: 12px;
+}
+
+.comment-body {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.5;
+}
+
+.status {
+  text-align: center;
+  margin-top: 60px;
+  font-size: 24px;
+}
+
+.error {
+  color: red;
+}
